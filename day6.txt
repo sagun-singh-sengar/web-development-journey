@@ -5,4 +5,4 @@ till date i have learned git and github
 where on topic i have learned-
 add,push,commit,configuring git,gitignore ,branches and switching deleting branches 
 
-looking forwark to learn more about web-dev
+looking forwark to learn more about web-dev (just a change for code)
